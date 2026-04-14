@@ -1,0 +1,2 @@
+datasets/url_datasets/phishing_url.csv filter=lfs diff=lfs merge=lfs -text
+models/url/rf.pkl filter=lfs diff=lfs merge=lfs -text
