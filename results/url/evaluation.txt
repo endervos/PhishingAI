@@ -1,0 +1,19 @@
+Ma trận nhầm lẫn (labels=[1: Phishing, 0: Benign]):
+[[ 61161   4988]
+ [  7327 128581]]
+
+Đánh giá mô hình:
+- Accuracy  : 0.94
+- Precision : 0.89
+- Recall    : 0.92
+
+Classification Report:
+              precision    recall  f1-score   support
+
+  0 (Benign)       0.96      0.95      0.95    135908
+1 (Phishing)       0.89      0.92      0.91     66149
+
+    accuracy                           0.94    202057
+   macro avg       0.93      0.94      0.93    202057
+weighted avg       0.94      0.94      0.94    202057
+
